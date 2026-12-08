@@ -1,0 +1,89 @@
+{
+  "record_id": "ARR-2025-1Q29S482V08T1VV0",
+  "version": "v2",
+  "zero_float_exact": true,
+  "suite_1_tridiagonal_determinants": {
+    "status": "PASS",
+    "checked_eps": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "exact_determinants": {
+      "1": "984852641/146410000",
+      "2": "28671827297961/442890250000",
+      "3": "16769609534215029/26794860125000",
+      "4": "982209532102336551/162108903756250",
+      "5": "5756004626635969272309/98075886772531250",
+      "6": "3373872073845843229955409/5933591149738140625"
+    }
+  },
+  "suite_2_rank1_factorization_and_zeno": {
+    "status": "PASS",
+    "rank1_det_remainder": 0,
+    "c_plus_factor_remainder": 0,
+    "c_minus_factor_remainder": 0,
+    "zeno_numerator_remainder": 0,
+    "cosh_q_mu3_w0": "13/12",
+    "cosh_q_mu3_whalf": "17/16",
+    "cosh_q_mu3_edge": "1"
+  },
+  "suite_3_topological_zero_mode": {
+    "status": "PASS",
+    "P_ZM_mu1_w0half_g3_10": {
+      "gam_2_5": "2172144/68405",
+      "gam_2_min": "167088/13681",
+      "gam_20": "4218972/68405"
+    }
+  },
+  "suite_4_qubit_sandwich_and_dual_rail": {
+    "status": "PASS",
+    "witness_z": "1/5",
+    "witness_r": "3/5",
+    "C_interval": [
+      "137714948647562941322848/797842276096343994140625",
+      "550859807676531983680097713/3191369104385375976562500000"
+    ],
+    "Cdot_over_Gam_interval": [
+      "23408338113540450702208/63320815563201904296875",
+      "1170417205715193327091307/3166040778160095214843750"
+    ],
+    "sandwich_verified": true,
+    "dual_rail_trace_preserving": true,
+    "dual_rail_coherence_rate_ratio": "1/2"
+  },
+  "suite_5_bohr_operator_system_vs_subalgebra": {
+    "status": "PASS",
+    "counterexample_energies": [
+      "0",
+      "9/10",
+      "9/5"
+    ],
+    "counterexample_closed": false,
+    "clustered_energies": [
+      "0",
+      "2/5",
+      "2",
+      "12/5"
+    ],
+    "clustered_closed": true,
+    "clustered_dimension": 8
+  },
+  "suite_6_comoving_window_and_floors": {
+    "status": "PASS",
+    "comoving_rates_eps_1_to_6": [
+      "19/25",
+      "18/25",
+      "17/25",
+      "16/25",
+      "3/5",
+      "14/25"
+    ],
+    "vanishing_distance_eps0": "20",
+    "single_site_decay_mu3_w0": "4/9",
+    "single_site_decay_mu1_zm": "1/4"
+  }
+}
