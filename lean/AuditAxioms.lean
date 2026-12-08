@@ -3,7 +3,7 @@ import HeisenbergCutResourceBoundary
 /-!
 # Axiom Audit for `HeisenbergCutResourceBoundary` (ARR-2025-1Q29S482V08T1VV0 v2)
 
-Prints `#print axioms` for all 35 theorems across all 6 layers.
+Prints `#print axioms` for all 36 theorems across all 6 layers.
 CI enforces zero `sorryAx`, zero `Lean.ofReduceBool`, and zero `Lean.trustCompiler`.
 -/
 
@@ -26,6 +26,7 @@ CI enforces zero `sorryAx`, zero `Lean.ofReduceBool`, and zero `Lean.trustCompil
 #print axioms HeisenbergCutResourceBoundary.zeno_numerator_exact_identity
 #print axioms HeisenbergCutResourceBoundary.zeno_numerator_strictly_pos
 #print axioms HeisenbergCutResourceBoundary.zeno_strong_loss_upper_bound
+#print axioms HeisenbergCutResourceBoundary.dark_mode_factorization_at_omega0_eq_mu
 
 -- Layer 3: Topological Phase (0 < mu < 2) Majorana Edge Zero Mode & Inverted U-Shaped Law
 #print axioms HeisenbergCutResourceBoundary.trivial_vs_topological_zero_roots

@@ -130,12 +130,22 @@ def verify_suite_2_rank1_factorization_and_zeno() -> dict:
     assert cosh_half_trivial == Fraction(17, 16) and cosh_half_trivial > 1
     assert cosh_edge_trivial == Fraction(1, 1)
 
+    # Exact dark-state locus verification at w0 = mu = 1/2, g = 3/10, gam = 2/5, eps = 3:
+    # At lam = i * sqrt(mu^2 + g^2) = i * sqrt(17/50), det(lam*I - X_3) == 0 identically!
+    mu_d = sp.Rational(1, 2)
+    g_d = sp.Rational(3, 10)
+    gam_d = sp.Rational(2, 5)
+    lam_d = sp.I * sp.sqrt(mu_d**2 + g_d**2)
+    X_dark = build_X_exact(3, mu_d, g_d, mu_d, gam_d)
+    assert sp.simplify((lam_d * sp.eye(8) - X_dark).det()) == 0
+
     return {
         "status": "PASS",
         "rank1_det_remainder": 0,
         "c_plus_factor_remainder": 0,
         "c_minus_factor_remainder": 0,
         "zeno_numerator_remainder": 0,
+        "dark_state_det_eps3": 0,
         "cosh_q_mu3_w0": str(cosh_w0_trivial),
         "cosh_q_mu3_whalf": str(cosh_half_trivial),
         "cosh_q_mu3_edge": str(cosh_edge_trivial),

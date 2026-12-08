@@ -27,6 +27,7 @@
     "c_plus_factor_remainder": 0,
     "c_minus_factor_remainder": 0,
     "zeno_numerator_remainder": 0,
+    "dark_state_det_eps3": 0,
     "cosh_q_mu3_w0": "13/12",
     "cosh_q_mu3_whalf": "17/16",
     "cosh_q_mu3_edge": "1"

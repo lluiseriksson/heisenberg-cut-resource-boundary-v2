@@ -60,7 +60,7 @@ def test_lean_audit_file_and_declaration_count() -> None:
     audit_path = ROOT / "lean" / "AuditAxioms.lean"
     text = audit_path.read_text(encoding="utf-8")
     lines = [ln.strip() for ln in text.splitlines() if ln.strip().startswith("#print axioms ")]
-    assert len(lines) == 35
+    assert len(lines) == 36
     lean_text = (ROOT / "lean" / "HeisenbergCutResourceBoundary.lean").read_text(encoding="utf-8")
     assert "sorry" not in lean_text
     assert "native_decide" not in lean_text

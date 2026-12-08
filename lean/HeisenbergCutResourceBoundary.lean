@@ -12,9 +12,9 @@ Author: Lluis Eriksson (Independent Researcher, Ostersund, Sweden)
 Record: ARR-2025-1Q29S482V08T1VV0 (v2)
 License: MIT
 
-Structure (35 audited theorems across 6 layers):
+Structure (36 audited theorems across 6 layers):
   Layer 1: Tridiagonal Kitaev-Buffer Minor Recurrence & Chebyshev-Binet Law (5 theorems)
-  Layer 2: Exact Rank-1 Left/Right Factorization, Sub-Gap Dispersion & Zeno 1/gamma Law (11 theorems)
+  Layer 2: Exact Rank-1 Left/Right Factorization, Dark-State Locus, Dispersion & Zeno Law (12 theorems)
   Layer 3: Topological Phase (0 < mu < 2) Majorana Edge Zero Mode & Inverted U-Shaped Law (6 theorems)
   Layer 4: Exact Two-Sided Qubit Dephasing Sandwich & Parity-Resolved Dual-Rail Bridge (5 theorems)
   Layer 5: Exact Bohr-Frequency Operator-System vs. Type-I Subalgebra Characterization (4 theorems)
@@ -490,6 +490,16 @@ theorem zeno_strong_loss_upper_bound {K : Type} [Field K] [LE K] [LT K]
   rw [← hlhs, ← hrhs]
   exact hfin
 
+/-- Theorem 36: Exact compactly supported dark-state locus at `w0 = mu`.
+    When `w0 = mu` and `lam^2 + mu^2 + g^2 = 0`, both `polyP4` and `polyP3` vanish simultaneously,
+    so `detPoly lam mu g mu z j = 0` identically for EVERY buffer width `eps = j + 2 >= 2`
+    and EVERY far-boundary loss rate `z = lam + gam/2` (`kappa(eps) = 0` identically). -/
+theorem dark_mode_factorization_at_omega0_eq_mu (lam g mu z : R) (j : Nat)
+    (hdark : lam ^ 2 + mu ^ 2 + g ^ 2 = 0) :
+    polyP4 lam mu g mu = 0 ∧ polyP3 lam mu g = 0 ∧ detPoly lam mu g mu z j = 0 := by
+  unfold detPoly polyP4 polyP3
+  grind
+
 end Layer2
 
 /-! ## Layer 3: Topological Phase (0 < mu < 2) Majorana Edge Zero Mode & Inverted U-Shaped Law -/
@@ -707,15 +717,19 @@ theorem dual_rail_parity_sector_invariant :
     ((0 + 0) % 2 = 0) ∧ ((1 + 1) % 2 = 0) ∧ ((1 + 0) % 2 = 1) := by
   decide
 
-/-- Theorem 27: Operational maintenance feasibility and infeasibility window. -/
+/-- Theorem 27: Pure-dephasing thermodynamic coherence-loss power window.
+    For pointer-preserving pure dephasing (`P_extra >= kBT * Cdot`) obeying the two-sided
+    sandwich `2 * Gam_phi * C <= Cdot <= Gam_phi * B_eta`, gives the infeasibility lower bound
+    `2 * kBT * Gam_phi * C <= P_extra` and the dissipative free-energy drain ceiling
+    `kBT * Cdot <= kBT * Gam_phi * B_eta`. -/
 theorem maintenance_power_feasibility_window {K : Type} [Field K] [LE K] [LT K]
     [Std.IsLinearOrder K] [Std.LawfulOrderLT K] [OrderedRing K]
-    (kBT Gam_coh kappa C B_eta Cdot P_extra : K)
+    (kBT Gam_phi C B_eta Cdot P_extra : K)
     (hkBT : 0 < kBT)
     (h2nd : kBT * Cdot ≤ P_extra)
-    (hlo : 2 * Gam_coh * C ≤ Cdot)
-    (hhi : Cdot ≤ kappa * B_eta) :
-    2 * kBT * Gam_coh * C ≤ P_extra ∧ kBT * Cdot ≤ kBT * kappa * B_eta := by
+    (hlo : 2 * Gam_phi * C ≤ Cdot)
+    (hhi : Cdot ≤ Gam_phi * B_eta) :
+    2 * kBT * Gam_phi * C ≤ P_extra ∧ kBT * Cdot ≤ kBT * Gam_phi * B_eta := by
   constructor
   · have h1 := f_mul_le_mul_left (by grind : (0 : K) ≤ kBT) hlo
     grind

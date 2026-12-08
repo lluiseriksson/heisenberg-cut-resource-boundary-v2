@@ -5,7 +5,7 @@
 - **Toolchain:** `leanprover/lean4:v4.36.0` (zero external packages, `Init.Grind.Ring` and `Init.Grind.Ordered` only).
 - **Files:** `lean/HeisenbergCutResourceBoundary.lean`, `lean/AuditAxioms.lean`.
 - **Flags:** `-DwarningAsError=true`.
-- **Result:** 35/35 theorems compiled with `0 sorry`, `0 warnings`, `0 native_decide`, and axioms strictly within `[propext, Classical.choice, Quot.sound]`.
+- **Result:** 36/36 theorems compiled with `0 sorry`, `0 warnings`, `0 native_decide`, and axioms strictly within `[propext, Classical.choice, Quot.sound]`.
 
 ## 2. AST Zero-Float Exact Rational & Symbolic Verification
 

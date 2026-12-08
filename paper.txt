@@ -19,28 +19,30 @@ exceeds the agent’s power and isolation budget. This revision resolves every f
 conceptual gap identified in the archived v1 record through five main results:
 1. Self-contained maintenance inequality, exact two-sided qubit sandwich, and
 third-law horizon (Section 2). We give a self-contained proof of Pextra ≥ kB T Ċloss (ρ) for
-pointer-preserving dephasing, correct an inverted modified logarithmic Sobolev inequality
-(MLSI) direction from v1, and prove the exact two-sided qubit sandwich 2Γϕ C(ρ) ≤
+pointer-preserving dephasing with a pointer-degenerate Hamiltonian and zero-entropy work
+battery, correct an inverted modified logarithmic Sobolev inequality (MLSI) direction from
 1+r
-Ċloss (ρ) ≤ Γϕ 1r ln 1−r
-C(ρ) for all Bloch radii 0 < r < 1. This establishes both the sharp
-MLSI constant α = 2Γϕ and a finite purity-capped upper bound (r ≤ 1 − 2η < 1), while
-proving that maintaining an exact pure superposition (r → 1− ) costs infinite power against
-any Γϕ > 0. We resolve fermionic parity superselection via an even-parity dual-rail encoding
-with a decoupled reference mode, yielding exact coherence decay rate Γcoh (ε) = 12 κ(ε), and
+v1, and prove the exact two-sided qubit sandwich 2Γϕ C(ρ) ≤ Ċloss (ρ) ≤ Γϕ 1r ln 1−r
+C(ρ)
+for all Bloch radii 0 < r < 1. This establishes both the sharp MLSI constant α = 2Γϕ and
+a finite purity-capped upper bound (r ≤ 1 − 2η < 1), while proving that maintaining an
+exact pure superposition (r → 1− ) costs infinite power against any Γϕ > 0. We resolve
+fermionic parity superselection via an even-parity dual-rail encoding with a decoupled
+reference mode, proving exact quadratic coherence relaxation Γcoh (ε) = 12 κ(ε) in the paired
+Kitaev wire while carefully distinguishing paired anomalous bulk pumping from numberconserving 3-level pure loss and proving why Jordan–Wigner spin mapping breaks locality
 √
-prove explicitly why Jordan–Wigner spin mapping breaks locality for L = γ cε .
-2. Exact rank-1 Chebyshev factorization, closed-form prefactor P∞ , and boundary
-Zeno 1/γ law (Section 3). For a fermionic probe coupled through a sweet-spot Kitaev
+for L = γ cε .
+2. Exact rank-1 Chebyshev factorization, dark-state locus, closed-form P∞ , and
+boundary Zeno 1/γ law (Section 3). For a fermionic probe coupled through a sweetspot Kitaev buffer (t = ∆p = 1, gap ∆ = |µ − 2|) of width ε to far-site Markovian loss L =
 √
-buffer (t = ∆p = 1, gap ∆ = |µ − 2|) of width ε to far-site Markovian loss L = γ cε , we
-prove an exact tridiagonal Laplace-cut reduction and an exact rank-1 left/right factorization
-of the full 2(ε + 1) × 2(ε + 1) Liouvillian characteristic polynomial for every finite ε ≥ 2.
-This yields an analytic proof (not a fit) of κ(ε) = P∞ (µ, ωb , g, γ) e−2q(ωb )ε (1 + O(e−2q(ωb )ε ))
-with cosh q(ω) = (µ2 + 4 − ω 2 )/(4µ), an explicit closed-form prefactor P∞ verified to 6–7
-significant digits against exact matrix eigenvalues across both trivial (µ > 2) and topological
-(0 < µ < 2) phases, and an exact strong-loss quantum Zeno suppression P∞ (γ) = Θ(1/γ)
-as γ → ∞.
+γ cε , we prove an exact tridiagonal Laplace-cut reduction and an exact rank-1 left/right
+factorization of the full 2(ε+1)×2(ε+1) Liouvillian characteristic polynomial for every finite
+ε ≥ 2. Away from the exact compactly supported dark-state locus ω0 = µ (where κ(ε) ≡ 0
+identically), this yields an analytic proof (not a fit) of κ(ε) = P∞ (µ, ωb , g, γ) e−2q(ωb )ε (1 +
+O(e−2q(ωb )ε )) with cosh q(ω) = (µ2 + 4 − ω 2 )/(4µ), an explicit closed-form prefactor P∞
+verified to 3–8 significant digits (relative errors 8.04 × 10−9 to 3.52 × 10−4 across all 11
+Table 1 benchmarks in both trivial and topological phases), and an exact strong-loss
+quantum Zeno suppression P∞ (γ) = Θ(1/γ) as γ → ∞.
 3. Topological Majorana edge zero mode and inverted U-shaped γ-law (Section 4).
 In the topological gapped phase 0 < µ < 2, the exact factorized secular equation pins an
 unpaired Majorana zero mode at ωZM = 0 whose decay rate obeys κZM (ε) = PZM (µ/2)2ε (1+
@@ -48,23 +50,23 @@ O((µ/2)2ε )) with PZM ∝ γ + 4µ2 /γ, uniquely minimized at γmin = 2µ—i
 to the Zeno peak of finite-frequency sub-gap modes.
 4. Operator systems vs. Type-I subalgebras (Section 5). We withdraw v1’s incorrect
 claim that sub-gap Bohr-frequency operators always form a protected subalgebra, prove by
-counterexample that V<∆ fails multiplicative closure whenever ω1 + ω2 ≥ ∆, and prove
-that V<∆ is a ∗ -subalgebra if and only if |Ea − Eb | < ∆ is transitive on Spec(HS ) (a
-gap-clustered Type-I block-diagonal algebra).
 
 1
 
-5. Causal-window artifact theorem and conditioned interacting conjecture (Sections 6–7). We retain and strengthen v1’s withdrawal of co-moving-window proxy evidence
+counterexample that V<∆ fails multiplicative closure whenever ω1 + ω2 ≥ ∆, and prove
+that V<∆ is a ∗ -subalgebra if and only if |Ea − Eb | < ∆ is transitive on Spec(HS ) (a
+gap-clustered Type-I block-diagonal algebra).
+5. Causal-window artifact theorem and conditioned interacting conjecture (Sections 6–7). We retain and strengthen v1’s withdrawal of co-moving-window proxy evidence
 with an analytic ballistic-arrival theorem and exact N = 7 transverse-field Ising controls,
 demonstrate an explicit heating-sink counterexample to unconditioned interacting rate
 inheritance, and restate the interacting-buffer conjecture with explicit KMS-passivity and
 weak-coupling hypotheses.
 All core algebraic identities and inequalities are machine-checked in standalone zero-Mathlib
-Lean 4.36.0 (35 audited theorems, -DwarningAsError=true, 0 sorry, 0 native_decide, axioms
+Lean 4.36.0 (36 audited theorems, -DwarningAsError=true, 0 sorry, 0 native_decide, axioms
 strictly within [propext,Classical.choice,Quot.sound]) and cross-checked by an AST-audited
 zero-float exact rational SymPy suite (6 suites, 8/8 pytest -W error) plus a separated
 deterministic numerical campaign, archived at https://github.com/lluiseriksson/hei
-senberg-cut-resource-boundary-v2 (release v1.0.0). Non-claims remain unchanged:
+senberg-cut-resource-boundary-v2 (release v1.0.1). Non-claims remain unchanged:
 nothing here derives the Born rule or selects single outcomes.
 
 1
@@ -103,11 +105,11 @@ generated by sub-gap-frequency operators,” overlooking that sums of sub-gap Bo
 • Unconditioned interacting conjecture and unsupported Wigner’s-friend corollary: v1’s interacting conjecture omitted a passivity/temperature constraint on the far-boundary sink (admitting
 a heating-sink counterexample), and v1’s discussion contained an unsupported claim that
 Wigner’s friend requires power exponential in decoherence bandwidth.
-This self-contained v2 manuscript resolves every one of these five issues analytically, confirms
-the algebraic core in standalone zero-Mathlib Lean 4.36.0 (35 theorems) and exact rational SymPy
 2
 
-verification (zero floating-point literals), and contrasts this spectral evanescent approach with our
+This self-contained v2 manuscript resolves every one of these five issues analytically, confirms
+the algebraic core in standalone zero-Mathlib Lean 4.36.0 (36 theorems) and exact rational SymPy
+verification (zero floating-point literals), and contrasts this spectral evanescent approach with our
 companion geometric Zeno-holonomy study [6] (https://airr.science/papers/ARR-2026-0FF
 03PQCTD89KBTM/), which bounds cut curvature via diamond-norm dissipative holonomy and sharp
 polygonal action laws. Companion AIRR records [7, 8, 9, 10] develop the split-inclusion Type III
@@ -140,9 +142,9 @@ where S(ρ) = − Tr[ρ ln ρ] and S(ρ ∥ σ) = Tr[ρ(ln ρ − ln σ)]. For a
 generator L and full-rank state ρ > 0, we define the instantaneous coherence-loss rate explicitly
 with a minus sign:
 d
+Ċloss (ρ) := − C(ρt )
 .
 (2)
-Ċloss (ρ) := − C(ρt )
 dt
 t=0
 Note that Ċloss (ρ) may be negative if L is coherence-generating; for incoherent (dephasing)
@@ -176,38 +178,38 @@ ln ρ∥∞ ≤ ln(η −1 ).
 To make this manuscript self-contained without outsourcing Eq. (1) of v1 to an external
 record, we prove the thermodynamic maintenance inequality directly in the pointer-degenerate
 thermal-operation setting (see [8] for general Davies dynamics).
-
 3
 
-Theorem 2.2 (Self-contained coherence-maintenance power bound; Imported/Interface). Let
-HS be pointer-degenerate (HS = E0 IS , or more generally [HS , ∆[·]] = 0 with pointer-preserving
-dissipation ∆[L(ρ)] = 0 so that Tr[HS L(ρ)] = 0). Suppose an agent maintains a full-rank state
-ρ stationary over infinitesimal time δt > 0 against L by coupling S to a thermal bath at inverse
-temperature β = (kB T )−1 (Gibbs state τB ) and an ideal work battery W via a thermal operation
-(energy-conserving unitary U on S ⊗ B ⊗ W preserving the pointer-basis marginal of S up to
-O(δt2 )). Then the extra work power Pextra := Ẇ supplied by the battery satisfies
+Theorem 2.2 (Self-contained coherence-maintenance power lower bound; Imported/Interface). Let
+HS = E0 IS be pointer-degenerate (so all pointer states carry equal energy and thermal operations
+require no external coherence catalyst; see [8] for non-degenerate HS with an external coherence
+reference), and let L be strictly pointer-preserving, ∆[L(ρ)] = 0. Suppose an agent maintains a
+full-rank state ρ stationary over infinitesimal time δt > 0 against L by coupling S to a thermal
+bath at inverse temperature β = (kB T )−1 (Gibbs state τB ) and an ideal zero-entropy work battery
+W (∆S(W ) = 0) via an energy-conserving unitary U on S ⊗ B ⊗ W . Then the extra work power
+Pextra := Ẇ supplied by the battery satisfies the necessary lower bound
 Pextra ≥ kB T Ċloss (ρ).
 
 (5)
 
 2
 Proof. Let ρdiss
-δt = ρ + δt L(ρ) + O(δt ) be the state after environmental dissipation. Under a
-thermal operation restoring ρdiss
-δt 7→ ρ using a thermal bath at temperature T and work input
-δW = Pextra δt, monotonicity of relative entropy under the partial trace over B gives the standard
-non-equilibrium free-energy second law [14, 15, 16]:
+δt = ρ + δt L(ρ) + O(δt ) be the state after environmental dissipation. Under an
+diss
+energy-conserving unitary restoring ρδt 7→ ρ with thermal bath τB and zero-entropy work battery
+(∆S(W ) = 0, work input δW = Pextra δt), monotonicity of relative entropy under the partial trace
+over B gives the standard non-equilibrium free-energy second law [14, 15, 16]:
 
 δW ≥ F (ρ) − F (ρdiss
 δt ),
 
 F (σ) := Tr[HS σ] − kB T S(σ).
 
-2
 diss
 2
-Because ∆[L(ρ)] = 0, both Tr[HS ρdiss
-δt ] = Tr[HS ρ] + O(δt ) and ∆[ρδt ] = ∆[ρ] + O(δt ). Thus
+Because HS = E0 IS and ∆[L(ρ)] = 0, both Tr[HS ρdiss
+δt ] = Tr[HS ρ] and ∆[ρδt ] = ∆[ρ] + O(δt ).
+Thus
 diss
 2
 F (ρ) − F (ρdiss
@@ -224,7 +226,8 @@ F (ρ) − F (ρdiss
 
 Dividing by δt and letting δt → 0+ yields (5). Moreover, since ∆[ρ] is stationary under L,
 maintaining the dephased classical state ∆[ρ] costs zero power (Pbaseline = 0), so Pextra = Pmin ≥
-kB T Ċloss (ρ) unconditionally.
+kB T Ċloss (ρ) unconditionally. Notice that (5) is a necessary second-law lower bound; it does not
+assert protocol-specific achievability without reversible control.
 
 2.2
 
@@ -243,12 +246,14 @@ Bloch radius r = z 2 + 4|c|2 ∈ (0, 1) and pointer basis {|0⟩, |1⟩} (σz -e
 Γ
 pure dephasing Lϕ (ρ) = 2ϕ (σz ρσz − ρ) (ċ = −Γϕ c, ż = 0, Γϕ > 0). Define the strictly increasing
 positive function
+g(s) :=
+
 ∞
 X
 1 1+s
 s2k
+ln
 = 2
-g(s) := ln
 s 1−s
 2k + 1
 k=0
@@ -281,7 +286,9 @@ s g(s) ds,
 
 Ċloss (ρ) =
 
-2. Exact two-sided sandwich: For every full-rank state (0 ≤ |z| ≤ r < 1),
+4
+
+2. Exact two-sided sandwich: For every full-rank state (0 ≤ |z| ≤ r < 1),
 2Γϕ C(ρ) ≤ Ċloss (ρ) ≤ 2Γϕ
 
 g(r)
@@ -293,9 +300,7 @@ g(|z|)
 In particular, the sharp MLSI constant is α = 2Γϕ (attained as r → 0+ ), and on any
 purity-capped ball r ≤ 1 − 2η < 1 (λmin (ρ) ≥ η > 0) the finite rate-domination bound
 Ċloss (ρ) ≤ Γϕ g(1 − 2η) C(ρ) holds uniformly.
-4
-
-3. Third-law pure-state divergence: Along the equatorial ray z = 0, r = 2|c| → 1− , C(ρ) →
+3. Third-law pure-state divergence: Along the equatorial ray z = 0, r = 2|c| → 1− , C(ρ) →
 Γ r
 1+r
 ln 2 remains bounded while Ċloss (ρ) = 2ϕ ln 1−r
@@ -307,10 +312,10 @@ Proof. The eigenvalues of ρ are 1±r
 2 and those of ∆[ρ] are
 2 . With binary entropy h2 (p) =
 1+s
+1
+1
 d
 1+s
-1
-1
 −p ln p − (1 − p) ln(1 − p), we have − ds h2 ( 2 ) = 2 ln 1−s = 2 s g(s). Integrating from |z| to r gives
 1+r
 1
@@ -347,8 +352,8 @@ Combining this with Ċloss (ρ) = 2ϕ g(r)(r2 − z 2 ) (qubit_coherence_loss_q
 gives (8) immediately, and g(|z|) ≥ 2 yields the final inequality. Finally, for any threshold M ≥ 1,
 setting η = (M + 1)−1 and r = 1 − 2η gives (1 + r)/(1 − r) = M (qubit_purity_divergent_lower_bound
 Γ (1−2η)
-in Lean 4), so Ċloss (ρ) ≥ ϕ 2
 ln M → +∞ while C(ρ) ≤ ln 2.
+in Lean 4), so Ċloss (ρ) ≥ ϕ 2
 
 2.3
 
@@ -380,44 +385,52 @@ Then:
 _r ai l_ pa ri ty _s ec to r_ in va ri an t in Lean 4: 0 + 0 ≡ 1 + 1 ≡ 0 (mod 2)), so every coherent
 superposition α|0L ⟩ + β|1L ⟩ is physically admissible, whereas |2L ⟩ lies in the opposite parity
 sector (1 + 0 ≡ 1 (mod 2)).
-2. Exact quadratic coherence decay rate: The logical coherence observable d0 d˜1 is quadratic
-in fermions and therefore belongs to the closed third-quantization Majorana covariance matrix
-Γ of the joint (d0 , d1 , c1 , . . . , cε ) system. Because d0 decouples with purely imaginary rapidities
-±iω0 , the exact asymptotic decay rate of ⟨d0 d˜1 ⟩(t) is
-Γcoh (ε) = − Re(λd0 + λprobe ) =
-
 5
 
+2. Exact quadratic coherence relaxation in the paired Kitaev wire (∆p = 1): The logical
+coherence observable d0 d˜1 is quadratic in fermions and belongs to the closed third-quantization
+Majorana covariance matrix Γ of the joint (d0 , d1 , c1 , . . . , cε ) system. Because d0 decouples
+with purely imaginary rapidities ±iω0 , the exact asymptotic relaxation rate of ⟨d0 d˜1 ⟩(t) is
 1
-κ(ε).
-2
-
+Γcoh (ε) = − Re(λd0 + λprobe ) = κ(ε).
 (10)
-
-3. Effective 3-level pointer coherence-loss scaling: In the secular weak-loss regime κ(ε) ≪
-∆
-dressed-mode jump operator J =
-p − ωb , tracing out the gapped buffer yields the effective
-κ(ε) |2L ⟩⟨1L | on span{|0L ⟩, |1L ⟩, |2L ⟩}, giving ċ = − 21 κ(ε)c, ṗ1 = −κ(ε)p1 , ṗ2 = +κ(ε)p1 ,
-ṗ0 = 0. Consequently, for every full-rank state ρL with λmin (ρL ) ≥ η > 0, Lemma 2.1 yields
-0 < I(ρL ) ≤ 2 ln(η −1 ),
-
+2
+Crucially, because pairing (∆p = 1) breaks particle-number conservation, cε |vac⟩ ̸= 0: L =
+√
+γ cε injects O(γ) bulk Bogoliubov excitations (driving the buffer to a non-equilibrium Gaussian
+steady state Γ∞ ) and couples d˜1 to both annihilation and creation terms. Thus, for ∆p = 1, (10)
+governs two-point covariance relaxation rather than a closed 3-level pure-loss jump channel.
+3. Exact 3-level pure-loss reduction in number-conserving gapped buffers (∆p =
+0): When the gapped buffer conserves particle number ([Hbuf , N ] = 0, e.g. a dimerized Su–
+Schrieffer–Heeger tight-binding chain with ∆p = 0), the Fock vacuum |0⟩ is strictly annihilated
+√
+by L = γ cε with zero bulk pumping, and tracing out the buffer in the secular regime
+κ(ε) ≪ ∆ − ωb yields the effective 3-level pure-loss generator Leff (ρL ) = κ(ε)D|2L ⟩⟨1L | (ρL ) on
+span{|0L ⟩, |1L ⟩, |2L ⟩} (ċ = − 21 κ(ε)c, ṗ1 = −κ(ε)p1 , ṗ2 = +κ(ε)p1 , ṗ0 = 0). For every full-rank
+state ρL with λmin (ρL ) ≥ η > 0 and coherence C(ρL ) > 0, Lemma 2.1 yields
 Ċloss (ρL ) = κ(ε) I(ρL ),
+
+0 < I(ρL ) ≤ 2 ln(η −1 ),
 
 (11)
 
-where I(ρL ) = Tr[D|2L ⟩⟨1L | (ρL )(ln ∆[ρL ] − ln ρL )] is strictly independent of ε.
-4. Bare-vs.-dressed transient accounting: Because the bare probe d1 has overlap Z =
-|⟨d1 |d˜1 ⟩|2 = 1 − O(g 2 /∆2 ) with the dressed bound state, initializing the bare mode d1 incurs an
-ε-independent O(g 2 /∆2 ) fast transient into the bulk band; the surviving weight Z (and any state
-initialized directly on d˜1 ) decays at the exact exponentially suppressed rate Γcoh (ε) = 21 κ(ε).
+where I(ρL ) = Tr[D|2L ⟩⟨1L | (ρL )(ln ∆[ρL ] − ln ρL )] is independent of ε (and I(ρL ) = 0 on
+diagonal states ρL = ∆[ρL ]). Note that ∆[Leff (ρL )] = κ(ε)p1 (|2L ⟩⟨2L | − |1L ⟩⟨1L |) ̸= 0, so this
+amplitude-damping channel is not pointer-preserving (see Proposition 7.1).
+4. Bare-vs.-dressed transient accounting: In the off-resonant regime |ω0 − ωedge | ≫ g (e.g.
+throughout the trivial phase µ > 2, or in the topological phase for ω0 ≫ g), the bare probe d1
+has overlap Z = 1 − O(g 2 /∆2 ) with the dressed bound state d˜1 , so initializing d1 incurs an
+ε-independent O(g 2 /∆2 ) transient into the bulk band before the surviving dressed component
+decays at rate Γcoh (ε) = 12 κ(ε). By contrast, in the topological phase 0 < µ < 2 at ω0 = 0, d1
+hybridizes strongly (∼ 50/50, Z ≈ 12 ) with the left Majorana edge zero mode.
 Proof. In the joint 2(ε + 2) × 2(ε + 2) Majorana rapidity matrix Xtot = Xd0 ⊕ Xε , all two-point
 relaxation rates are sums of pairs of eigenvalues of Xtot [19, 20]. Since Xd0 is skew-symmetric with
-eigenvalues ±iω0 (Re λd0 = 0) and Xε has dressed bound-state rapidity λprobe = − 12 κ(ε) ± iωb , the
-cross-covariance block linking d0 and d˜1 decays as e−κ(ε)t/2 , giving (10). For the 3-level effective
-Lindbladian Leff (ρL ) = κ(ε)D|2L ⟩⟨1L | (ρL ) (verified symbolically in Suite 4 of our zero-float verifier),
-∥D|2L ⟩⟨1L | (ρL )∥1 ≤ 2 since DJ is a difference of two trace-norm contractions; applying Lemma 2.1
-yields (11).
+eigenvalues ±iω0 (Re λd0 = 0) and Xε has dressed bound-state rapidity λprobe = − 12 κ(ε) ± iωb ,
+the cross-covariance block linking d0 and d˜1 relaxes at rate κ(ε)/2, proving (10). For a numberconserving gapped buffer (∆p = 0), cε |0⟩ = 0 eliminates anomalous creation terms and leaves
+Leff (ρL ) = κ(ε)D|2L ⟩⟨1L | (ρL ) (verified symbolically in Suite 4 of our zero-float verifier). Since DJ
+is a difference of two trace-norm contractions, ∥DJ (ρL )∥1 ≤ 2, and Lemma 2.1 yields (11) (with
+I(ρL ) > 0 whenever C(ρL ) > 0 by strict data processing of relative entropy under the strictly
+off-diagonal-damping map etLeff ).
 Remark 2.5 (Jordan–Wigner non-locality distinction). Under the Jordan–Wigner transformation
 Q
 √
@@ -426,9 +439,7 @@ z
 cj = ( j−1
 γ cε maps to a non-local spin operator
 m=0 σm )σj , the local fermionic dissipator L =
-z
-x
-carrying a σ0 string that directly dephases σ0 on site 0 at rate O(γ), bypassing the buffer
+carrying a σ0z string that directly dephases σ0x on site 0 at rate O(γ), bypassing the buffer
 √
 entirely. Conversely, a genuinely local spin dissipator Lspin = γ σε− is non-quadratic in fermions
 and belongs to the interacting class of Conjecture 7.3. Accordingly, Section 3 must be read
@@ -445,7 +456,9 @@ Model and exact tridiagonal Majorana reduction
 
 Consider a fermionic probe mode d of bare frequency ω0 ≥ 0, coupled with hopping g > 0 to site 1
 of a sweet-spot Kitaev chain [21] (t = ∆p = 1, chemical potential µ > 0) of ε ≥ 1 sites, with a
-local Markovian particle-loss dissipator on the far boundary site ε:
+6
+
+local Markovian particle-loss dissipator on the far boundary site ε:
 H = ω0 d† d+g(d† c1 +c†1 d)+
 
 ε−1
@@ -466,14 +479,15 @@ ci ci ,
 
 L=
 
+i=1
+
 √
 
 γ cε .
-
-i=1
-
 (12)
+
 The bulk Bogoliubov quasiparticle dispersion is E(k)2 = µ2 + 4 + 4µ cos k, spanning the band
+
 [|µ − 2|, µ + 2] with bulk spectral gap ∆ = |µ − 2| (trivial gapped phase µ > 2, topological gapped
 phase 0 < µ < 2, critical gapless point µ = 2).
 Introduce the 2(ε + 1) Hermitian Majorana operators a2j = cj + c†j , a2j+1 = −i(cj − c†j )
@@ -492,10 +506,7 @@ M = ℓ̄ℓT .
 
 Crucially, at the sweet spot t = ∆p = 1, the a2i a2i+3 cross-terms cancel identically in −(c†i ci+1 +
 h.c.) + (ci ci+1 + h.c.) = i a2i+1 a2i+2 . Therefore the 2(ε + 1) × 2(ε + 1) matrix Xε has nonzero
-
-6
-
-entries strictly given by:
+entries strictly given by:
 (Xε )0,1 = −(Xε )1,0 = ω0 ,
 
 (Xε )0,3 = −(Xε )3,0 = g,
@@ -544,11 +555,13 @@ r+ + r− = λ2 + µ2 + 4,
 
 r+ r− = 4µ2 .
 
-(16)
-
 Then for every finite buffer width ε ≥ 2:
 1. Exact Laplace-cut identity: det(λI − Xε ) = P4 (λ) Eε−1 + 4P3 (λ) Oε−1 .
-2. Exact two-step Chebyshev recurrence: Both Ej and Oj obey uj+2 = (λ2 + µ2 + 4)uj+1 −
+7
+
+(16)
+
+2. Exact two-step Chebyshev recurrence: Both Ej and Oj obey uj+2 = (λ2 + µ2 + 4)uj+1 −
 4µ2 uj for all j ≥ 1.
 3. Exact rank-1 factorization: Because (r+ − 4)(4 − r− ) = 4λ2 identically under (16),
 ε−2
@@ -578,9 +591,7 @@ tridiagonal block (indices 4, . . . , 2ε + 1) solely through (λI − Xε )3,4 
 Direct cofactor expansion gives det(M4 ) = P4 (λ) and det(M3 ) = P3 (λ) (top-left 3×3 minor), while
 Laplace expansion across the single (3, 4) bond yields det(λI − Xε ) = P4 (λ)d2ε−2 + 4P3 (λ)d2ε−3 =
 P4 Eε−1 + 4P3 Oε−1 (verified identically for ε = 1, . . . , 6 in Suite 1 of our exact verifier).
-7
-
-Eliminating d2j+1 (resp. d2j ) between the two lines of (14) gives the identical 2-step recurrence
+Eliminating d2j+1 (resp. d2j ) between the two lines of (14) gives the identical 2-step recurrence
 uj+2 = (λ2 + µ2 + 4)uj+1 − 4µ2 uj for both Ej and Oj (Lean 4 Theorems 1–2). By Binet’s
 ε−2
 ε−2
@@ -634,31 +645,34 @@ P4 (iω) and 4(iω)P3 (iω) = −4ω 2 (g 2 + ω02 − ω 2 ) are real). Define 
 F− (ω) := F (iω; r− (iω)).
 Theorem 3.2 (Exact asymptotic rate inheritance, closed-form prefactor P∞ , and quantum Zeno
 1/γ law; Theorem, algebraic core in Lean 4 Theorems 13–16 ). Let µ > 0, µ ̸= 2, γ > 0, and
-let ωb ∈ (0, |µ − 2|) be a simple root of the semi-infinite bound-state equation F+ (ωb ) = 0 (i.e.
-F+′ (ωb ) ̸= 0). Then for all sufficiently large ε, Xε possesses a unique eigenvalue λε converging to
-iωb with exact asymptotic probe decay rate κ(ε) := −2 Re λε :
+let ωb ∈ (0, |µ − 2|) be a simple non-degenerate root of the semi-infinite bound-state equation
+F+ (ωb ) = 0 satisfying F+′ (ωb ) ̸= 0 and F− (ωb ) ̸= 0 (which excludes the exact dark-state locus
+ω0 = µ of Corollary 3.3 below). Then for all sufficiently large ε, Xε possesses a unique eigenvalue
+λε converging to iωb with exact asymptotic probe decay rate κ(ε) := −2 Re λε :
 
 
 κ(ε) = P∞ (µ, ωb , g, γ) e−2q(ωb )ε 1 + O e−2q(ωb )ε
+8
 
 
 
+,
+
 (21)
 
-,
+where the exact closed-form prefactor is
+P∞ (µ, ωb , g, γ) =
 
-where the exact closed-form prefactor is
-P∞ (µ, ωb , g, γ) = 2 e4q(ωb )
-
-BR (iωb , γ; r+ )
 F− (ωb )
+2 e4q(ωb ) ′
 Im
-,
-′
 F+ (ωb )
-BR (iωb , γ; r− )
+
 
 
+BR (iωb , γ; r+ )
+,
+BR (iωb , γ; r− )
 
 
 (22)
@@ -684,7 +698,9 @@ i > 0.
 
 (23)
 
-Consequently, for fixed (µ, ω0 , g) and sub-gap ωb > 0:
+Because Xε = H − 2 Re M is dissipative (Re M ⪰ 0), every eigenvalue obeys Re λε ≤ 0 and hence
+P∞ ≥ 0; combined with F− (ωb ) ̸= 0 and (23), this forces F− (ωb )/F+′ (ωb ) > 0 and P∞ > 0 strictly.
+Consequently, for fixed (µ, ω0 , g) and non-degenerate sub-gap ωb > 0:
 1. Weak-γ Fermi golden rule: P∞ (γ) = Θ(γ) as γ → 0+ .
 2. Strong-γ quantum Zeno suppression: For all γ 2 ≥ 4(µ2 + ωb2 ), the impedance factor
 −)
@@ -692,14 +708,12 @@ obeys the exact upper bound Im(BR (r+ )/BR (r− )) ≤ 4(r+ω−r
 γ −1 , hence P∞ (γ) = Θ(1/γ) as
 b
 γ → +∞.
-8
-
-3. In-band and critical breakdown: For in-band frequencies ω ∈ [|µ − 2|, µ + 2] or at criticality
+3. In-band and critical breakdown: For in-band frequencies ω ∈ [|µ − 2|, µ + 2] or at criticality
 µ = 2 (∆ = 0), χ(ω) ∈ [−1, 1], so |r− /r+ | = 1 and exponential suppression vanishes identically.
 Proof. Because F (λ; r+ (λ)) is analytic in a neighborhood of λ = iωb (as χ(ωb ) > 1 avoids the
 d
-square-root branch cut) with F (iωb ; r+ (iωb )) = 0 and dλ
 F (λ; r+ (λ)) λ=iω = −iF+′ (ωb ) ̸= 0, and
+square-root branch cut) with F (iωb ; r+ (iωb )) = 0 and dλ
 b
 
 the right-hand side of (18) is analytic with norm O(e−2q(ωb )ε ), Rouché’s theorem (equivalently the
@@ -709,11 +723,14 @@ simple root λε = iωb + δλε satisfying
 
 
 BR (iωb , γ; r+ ) −2q(ωb )(ε−2)
-+ O e−4q(ωb )ε .
 e
++ O e−4q(ωb )ε .
 BR (iωb , γ; r− )
 
 Multiplying by i/F+′ (ωb ) and taking −2 Re(·) (using that F− (ωb )/F+′ (ωb ) is real) gives (21)–(22).
+Since HT = −H and Re M ⪰ 0, any eigenvector v of Xε satisfies Re λ = −2(v † Re M v)/(v † v) ≤ 0,
+so P∞ ≥ 0; with F− (ωb ) ̸= 0 and (23) strictly positive, it follows that F− (ωb )/F+′ (ωb ) > 0 and
+P∞ > 0.
 For (23), expanding BR (iω, γ; r) = iω((iω + γ2 )2 + µ2 ) + (4 − r)(iω + γ2 ) gives 2 Re BR (r) =
 γ(4 − r − 2ω 2 ) and 4 Im BR (r) = ω(γ 2 + 4(µ2 + 4 − ω 2 − r)). Substituting r+ + r− = µ2 + 4 − ω 2
 simplifies 4 Im BR (r+ ) = ω(γ 2 + 4r− ) and 4 Im BR (r− ) = ω(γ 2 + 4r+ ) (Lean 4 Theorem 13).
@@ -721,8 +738,25 @@ Computing 8(Im BR (r+ ) Re BR (r− ) − Re BR (r+ ) Im BR (r− )) yields the 
 γω(r+ − r− )(γ 2 + 4µ2 + 4ω 2 ) > 0 (Lean 4 Theorems 14–15). Dropping the nonnegative real-part
 square in |BR (r− )|2 and noting γ 2 + 4µ2 + 4ωb2 ≤ 2γ 2 for γ 2 ≥ 4(µ2 + ωb2 ) yields the explicit Zeno
 1/γ bound (Lean 4 Theorem 16).
+Corollary 3.3 (Exact compactly supported dark-state locus ω0 = µ; Theorem, Lean 4 Theorem 36 ). The non-degeneracy hypothesis F− (ωb ) ̸= 0 in Theorem 3.2 is sharp. Specifically, when
+ω0 = µ, the probe-interface
+polynomials factor as P4 (λ) = (λ2 +µ2 +g 2 )2 and P3 (λ) = λ(λ2 +µ2 +g 2 ).
+p
+Hence at λdark = ±i µ2 + g 2 , both P4 (λdark ) = 0 and P3 (λdark ) = 0 simultaneously, forcing
+F+ (ωdark ) = F− (ωdark ) = 0 and det(λdark I − Xε ) ≡ 0 identically for every ε ≥ 2 and γ > 0
+(da rk _m od e_ fa ct or iz at io n_ at _o me ga 0_ eq _m u in Lean 4; exact det p
+= 0 verified at µ = ω0 =
+√
+1
+3
+4 − 4µ, ωdark = µ2 + g 2 < 2 − µ = ∆ lies
+2 , g = 10 , ε = 3 in Suite 2). For 0 < µ < 1 and g <
+strictly inside the gap as a compactly supported dark eigenmode on Majorana indices {0, 1, 2} with
+zero amplitude on sites i ≥ 2 and identically vanishing decay rate κ(ε) ≡ 0.
 
-4
+9
+
+4
 
 Topological Phase (0 < µ < 2): Majorana Edge Zero Mode and
 Inverted U-Shaped γ-Law
@@ -734,7 +768,8 @@ doublet formed when ω0 = 0 resonates with the left Majorana edge zero mode). Ho
 the two probe Majoranas (a0 , a1 ) to the buffer’s left Majorana zero mode leaves one unpaired
 Majorana zero mode pinned at ωZM = 0, which exhibits a qualitatively different γ-dependence.
 Theorem 4.1 (Topological Majorana edge zero mode and inverted U-shaped γ-law; Theorem,
-Lean 4 Theorems 17–22 ). Let 0 < µ < 2, γ > 0, and (g, ω0 ) ̸= (0, 0). Then:
+Lean 4 Theorems 17–22 ). Let 0 < µ < 2, γ > 0, g > 0, and ω0 ≥ 0 (the standing sign conditions
+of Section 3, ensuring g 2 + µω0 > 0). Then:
 1. Zero-mode pinning: At λ = 0, the Vieta roots (16) are r+ (0) = 4 > µ2 = r− (0) (whereas in
 the trivial phase µ > 2, r+ (0) = µ2 > 4 = r− (0)). Consequently F (0; r+ (0)) = (4−4)P4 (0)+0 =
 0 identically, pinning an exact zero-frequency Majorana bound state ωZM = 0.
@@ -748,22 +783,29 @@ i
 = 2γ (g 2 + µω0 )2 + (4 − µ2 )(g 2 + ω02 ) > 0,
 ∂λ λ=0
 
-and negative constant term B0 := C− (0, γ) = − 41 (4 − µ2 )(g 2 + µω0 )2 (γ 2 + 4µ2 ). The zeromode eigenvalue λZM (ε) ∈ (−∞, 0) is purely real and its exact decay rate κZM (ε) = −2λZM (ε)
-satisfies
- 2ε 
-
-µ
+and strictly negative constant term B0 := C− (0, γ) = − 14 (4 − µ2 )(g 2 + µω0 )2 (γ 2 + 4µ2 ) < 0.
+For fixed γ > 0 and large ε, the zero-mode eigenvalue λZM (ε) ∈ (−∞, 0) is purely real and its
+exact decay rate κZM (ε) = −2λZM (ε) satisfies
 κZM (ε) = PZM (µ, ω0 , g, γ)
-1 + O (µ/2)2ε ,
-(24)
+
+ 2ε 
+µ
+
 2
+
+1 + O (µ/2)2ε
+
+
+
+(24)
+
+,
+
 where e−2q(0) = (µ/2)2 < 1 and the exact closed-form prefactor is
 4(4 − µ2 )(g 2 + µω0 )2
 
 PZM (µ, ω0 , g, γ) = 4  2
 µ (g + µω0 )2 + (4 − µ2 )(g 2 + ω02 )
-
-9
 
 4µ2
 γ+
@@ -774,6 +816,40 @@ PZM (µ, ω0 , g, γ) = 4  2
 .
 
 (25)
+
+3. Exact AM–GM minimum at γmin = 2µ: By γ + 4µ2 /γ ≥ 4µ (with equality iff γ = 2µ),
+PZM (γ) is uniquely minimized at γmin = 2µ. In the asymptotic non-hybridized window
+(µ/2)ε ≪ γ ≪ (µ/2)−ε (where the quadratic discriminant A21 − 4A2 |B0 |(µ/2)2ε−4 remains
+positive, since A1 = Θ(γ) while the λ2 coefficient A2 = Θ(γ 2 )), κZM (ε) grows as 1/γ as γ
+decreases toward (µ/2)ε and linearly as γ as γ increases toward (µ/2)−ε —the exact inverse of
+the Zeno peak in Theorem 3.2.
+4
+2
+Proof. Differentiating (16) at λ = 0 with r+ (0) = 4, r− (0) = µ2 gives r+ (λ) = 4 + 4−µ
+2λ +
+2
+
+µ
+2
+4
+O(λ4 ) and r− (λ) = µ2 − 4−µ
+2 λ + O(λ ). Substituting into C+ = P4 (E2 − r− E1 ) + 4P3 (O2 −
+r− O1 ) and C− = P4 (E2 − r+ E1 ) + 4P3 (O2 − r+ O1 ) gives C+ (0, γ) = 0, A1 , and B0 as stated
+(verified symbolically in Suite 3 of our exact verifier, with sum-of-squares positivity and exact B0
+ε−2
+ε−2
+evaluation machine-checked in Lean 4 Theorems 17–20). From C+ (λ, γ)r+
+= C− (λ, γ)r−
+, the
+2(ε−2)
+2
+ε−2
+implicit function theorem in ζ = (µ/2)
+yields λZM (ε) = (B0 /A1 )(µ /4) (1 + O((µ/2)2ε ));
+multiplying by −2 and absorbing (4/µ2 )2 = 16/µ4 yields (24)–(25). The AM–GM minimum and
+strict monotonicity of (µ/2)2ε are Lean 4 Theorems 21–22.
+
+10
 
 Table 1: Zero-fit validation of Theorems 3.2 and 4.1 against exact eigenvalues of Xε . All
 quantities (ωb , 2q(ωb ), P∞ ) are computed analytically with zero fitted parameters; relative error is
@@ -898,76 +974,7 @@ Topo ZM (1, 0.5, 0.3, 200.0)
 2.26 × 10−7
 2.43 × 10−6
 
-3. Exact AM–GM minimum at γmin = 2µ: By γ + 4µ2 /γ ≥ 4µ (with equality iff γ = 2µ),
-PZM (γ) is minimized at γmin = 2µ and grows as 1/γ as γ → 0+ (for γ ≫ (µ/2)ε ) and linearly
-as γ as γ → +∞ (for γ(µ/2)2ε ≪ 1)—the exact inverse of the Zeno peak in Theorem 3.2.
-4
-2
-Proof. Differentiating (16) at λ = 0 with r+ (0) = 4, r− (0) = µ2 gives r+ (λ) = 4 + 4−µ
-2λ +
-2
-
-µ
-2
-4
-O(λ4 ) and r− (λ) = µ2 − 4−µ
-2 λ + O(λ ). Substituting into C+ = P4 (E2 − r− E1 ) + 4P3 (O2 −
-r− O1 ) and C− = P4 (E2 − r+ E1 ) + 4P3 (O2 − r+ O1 ) gives C+ (0, γ) = 0, A1 , and B0 as stated
-(verified symbolically in Suite 3 of our exact verifier, with sum-of-squares positivity and exact B0
-ε−2
-ε−2
-evaluation machine-checked in Lean 4 Theorems 17–20). From C+ (λ, γ)r+
-= C− (λ, γ)r−
-, the
-2(ε−2)
-2
-ε−2
-implicit function theorem in ζ = (µ/2)
-yields λZM (ε) = (B0 /A1 )(µ /4) (1 + O((µ/2)2ε ));
-multiplying by −2 and absorbing (4/µ2 )2 = 16/µ4 yields (24)–(25). The AM–GM minimum and
-strict monotonicity of (µ/2)2ε are Lean 4 Theorems 21–22.
-
-Quantitative validation across phases and loss regimes. Table 1 compares exact numerical
-eigenvalues of Xε against the parameter-free analytic formulas (21)–(22) and (24)–(25) across
-trivial (µ = 3), strong-Zeno (γ = 20, 200), topological finite-ωb (µ = 1), and topological Majorana
-zero-mode regimes. Figure 1 displays the exact exponential decay curves alongside the dramatic
-contrast between the finite-ωb Zeno 1/γ peak and the topological zero-mode inverted-U minimum
-at γmin = 2µ. Figure 2(a) illustrates
-the topological phase (µ = 1), including the zero-mode
-p
-hybridization splitting ωb ≈ g 1 − (µ/2)2 ≈ 0.2598 when ω0 = 0.
-
-5
-
-Spectral Protection: Operator Systems vs. Type-I Subalgebras
-
-Version 1 claimed (Abstract, Section 3.3, Section 7) that a gapped buffer stabilizes “the subalgebra generated by sub-gap-frequency operators,” identifying it with a Type-I split interpolating
-subalgebra. That claim is mathematically false in general, and we formally withdraw and replace
-it with an exact algebraic characterization.
-P −1
-Let HS = N
-a=0 Ea |a⟩⟨a| be a finite-dimensional system Hamiltonian with real eigenvalues
-−1
-{Ea }N
-,
-and
-define
-the sub-gap Bohr operator subspace for gap ∆ > 0:
-a=0
-V<∆ (HS ) := span |a⟩⟨b| : |Ea − Eb | < ∆
-
-
-⊆ B(HS ).
-
-(26)
-
-Theorem 5.1 (Operator-system vs. Type-I subalgebra criterion; Theorem, Lean 4 Theorems 28–31 ). For any finite-dimensional HS and ∆ > 0:
-1. Operator system: V<∆ (HS ) is always a concrete operator system (linear subspace containing
-IS and closed under adjoints).
-
-10
-
-(a) Exact Liouvillian κ(ε) vs. parameter-free P∞e−2q(ω )ε
+(a) Exact Liouvillian κ(ε) vs. parameter-free P∞e−2q(ω )ε
 
 103
 
@@ -1016,10 +1023,10 @@ Topological ZM prefactor PZM(γ) (μ = 1)
 102
 10−3
 
+30
+
 Sub-gap ωb > 0: P∞(γ) (Zeno 1/γ)
 Topo ZM ω = 0: PZM(γ) (min at 2μ)
-
-30
 
 10−1
 
@@ -1039,6 +1046,44 @@ together with in-band (ω0 = 2, grey) and critical (µ = 2, ∆ = 0, purple) bre
 Exact γ-dependence contrasting finite-frequency quantum Zeno 1/γ suppression of P∞ (γ) (blue,
 µ = 3) with the topological Majorana zero mode’s inverted U-shaped prefactor PZM (γ) ∝ γ +4µ2 /γ
 (red, µ = 1, uniquely minimized at γmin = 2µ = 2).
+Quantitative validation across phases and loss regimes. Table 1 compares exact numerical
+eigenvalues of Xε against the parameter-free analytic formulas (21)–(22) and (24)–(25) across
+trivial (µ = 3), strong-Zeno (γ = 20, 200), topological finite-ωb (µ = 1), and topological Majorana
+zero-mode regimes. Figure 1 displays the exact exponential decay curves alongside the dramatic
+contrast between the finite-ωb Zeno 1/γ peak and the topological zero-mode inverted-U minimum
+at γmin = 2µ. Figure 2(a) illustrates
+the topological phase (µ = 1), including the zero-mode
+p
+hybridization splitting ωb ≈ g 1 − (µ/2)2 ≈ 0.2598 when ω0 = 0.
+
+5
+
+Spectral Protection: Operator Systems vs. Type-I Subalgebras
+
+Version 1 claimed (Abstract, Section 3.3, Section 7) that a gapped buffer stabilizes “the subalgebra generated by sub-gap-frequency operators,” identifying it with a Type-I split interpolating
+subalgebra. That claim is mathematically false in general, and we formally withdraw and replace
+it with an exact algebraic characterization.
+P −1
+Let HS = N
+a=0 Ea |a⟩⟨a| be a finite-dimensional system Hamiltonian with real eigenvalues
+
+11
+
+−1
+{Ea }N
+a=0 , and define the sub-gap Bohr operator subspace for gap ∆ > 0:
+
+V<∆ (HS ) := span |a⟩⟨b| : |Ea − Eb | < ∆
+
+⊆ B(HS ).
+
+
+
+(26)
+
+Theorem 5.1 (Operator-system vs. Type-I subalgebra criterion; Theorem, Lean 4 Theorems 28–31 ). For any finite-dimensional HS and ∆ > 0:
+1. Operator system: V<∆ (HS ) is always a concrete operator system (linear subspace containing
+IS and closed under adjoints).
 2. Failure of multiplicative closure: In general, V<∆ (HS ) is not a subalgebra. Explicitly,
 9 9
 for ∆ = 1 and the 3-level spectrum E = (0, 10
@@ -1055,8 +1100,8 @@ Proof. Reflexivity (|Ea − Ea | = 0 < ∆) gives IS = a |a⟩⟨a| ∈ V<∆ an
 |Ea − Eb |) gives adjoint closure (Lean 4 Theorem 28). Since matrix units obey |a⟩⟨b| |c⟩⟨d| =
 δbc |a⟩⟨d|, the linear span V<∆ is closed under multiplication if and only if a ∼∆ b and b ∼∆ c
 9 9
-, 5 ) (Lean 4 Theorem 29). When ∼∆
 imply a ∼∆ c (Lean 4 Theorem 30), which fails at E = (0, 10
+, 5 ) (Lean 4 Theorem 29). When ∼∆
 is transitive, it is an equivalence relation whose equivalence classes Ck have diameter < ∆ and
 L
 mutual separation ≥ ∆, giving V<∆ = k B(HCk ) (Lean 4 Theorem 31; exact 4-level clustered
@@ -1076,21 +1121,15 @@ Theorem
 Before Section 3 established exact Liouvillian rate inheritance, the earliest version of this work
 supported exponential suppression using a finite-time co-moving-window proxy on a transverse-field
 P −2 x x
-PN −1 z
+P −1 z
 Ising chain (TFIM), HTFIM = −J N
-i=0 σi σi+1 − h
+σi σi+1 − h N
+i=0
 i=0 σi (J = 1, h = 1.5), with system site 0,
-
-11
-
-amplitude-damping sink L =
-κint (ε) :=
-
-√
-
-−
-γσε+1
+√ −
+amplitude-damping sink L = γσε+1
 at separation ε, and window-averaged coherence-loss rate
+κint (ε) :=
 
 1
 Cx (t0 )
@@ -1123,57 +1162,11 @@ at t0 (ε) = αε/v with 0 < α < 1, the post-arrival exposure is
 vτ
 
 
+12
+
 
 
 (28)
-
-vτ
-which is strictly decreasing on 0 ≤ ε ≤ ε0 := 1−α
-and vanishes identically for ε ≥ ε0 , despite the
-complete absence of any spectral gap. By contrast, over any fixed absolute window [t1 , t2 ] with
-t1 ≥ tarr (ε), κint ≡ γ0 is strictly constant.
-
-Proof. Because t0 (ε) = αε/v < ε/v = tarr (ε), the interval [t0 , t0 + τ ] ∩ [tarr , ∞) has length
-τeff (ε) = max(0, t0 +τ −tarr ) = max(0, τ −(1−α)ε/v), strictly decreasing in ε (Lean 4 Theorem 32).
-Integrating the piecewise-constant rate γ0 1t≥tarr over [t0 , t0 +τ ] and dividing by τ yields (28), strictly
-decreasing for ε1 < ε2 ≤ ε0 (Lean 4 Theorem 33). At v1 parameters (α = 45 , v = 2, τ = 2, γ0 = 45 ),
-ε
-κint (ε) = 54 (1 − 20
-) drops linearly to zero at ε0 = 20 (Suite 6).
-Figure 2(b) confirms this diagnosis on exact full-density-matrix Lindblad RK4 integration of
-the N = 7 TFIM (J = 1, γ = 0.8, τ = 2, dt = 0.05, initial state | ↑ · · · ↑⟩z with maximal Cx ,
-subtracting the exact γ = 0 unitary baseline): over ε = 1, . . . , 5, the co-moving dissipative excess
-∆κint = κγint − κ0int decays with apparent log-slope 0.164/site in the gapped phase (h = 1.5), but
-with a steeper slope 0.237/site at the gapless critical point (h = 1.0), while the fixed window [3, 5]
-shows no exponential decay at all (rising from 0.170 to 3.265 as the causal front and finite-chain
-boundary reflection traverse the window). Moreover, site 0 of a homogeneous TFIM is spectrally
-in-band with its own magnon continuum, so no gap protection exists without a detuned sub-gap
-probe. Reliable numerical diagnostics must therefore extract asymptotic Liouvillian rapidities
-(or fixed-window long-time tails), always subtract γ = 0, and always pass a gapless critical-point
-control.
-
-7
-
-Operational Resource Horizon, Heating-Sink Counterexample,
-and Revised Interacting Conjecture
-
-7.1
-
-Logarithmic isolation cost and thermal/bypass saturation floors
-
-Combining the exact evanescent rate law (21) with realistic physical floors—thermal bulk activation
-κth ∼ e−∆/(kB T ) and direct bypass coupling κbypass ∼ gb2 —yields the total effective decay rate
-κtot (ε) = P∞ e−2q(ωb )ε + κfloor ,
-
-κfloor := κth + κbypass > 0.
-
-(29)
-
-Proposition 7.1 (Operational feasibility window, logarithmic width law, and floor saturation;
-Interface, Lean 4 Theorems 27, 34, 35 ). Consider a purity-capped dual-rail or qubit state ρ
-(λmin (ρ) ≥ η > 0) with coherence C(ρ) > 0, maintained at temperature T under Theorem 2.2,
-Theorem 2.3, and Proposition 2.4:
-12
 
 (a) Topological Kitaev buffer (μ = 1, Δ = 1, γ = 0.4)
 
@@ -1263,13 +1256,70 @@ full-density-matrix control (γ = 0.8, τ = 2): the co-moving dissipative excess
 gapless critical point h = 1.0 (slope 0.237) than in the gapped phase h = 1.5 (slope 0.164), while
 the fixed window [3, 5] exhibits no exponential suppression, confirming that co-moving windows
 track causal arrival kinematics rather than gap physics.
-1. Two-sided power window: Any agent with power budget Pmax < 2kB T Γcoh (ε) C(ρ) cannot
-sustain ρ (effective classicality), whereas a budget Pmax ≥ kB T κtot (ε) B(η) suffices above the
-thermodynamic floor (Lean 4 Theorem 27), with B(η) = 2 ln(η −1 ) in the dual-rail channel or
-B(η) = 12 g(1 − 2η)C(ρ) for pure dephasing.
+vτ
+which is strictly decreasing on 0 ≤ ε ≤ ε0 := 1−α
+and vanishes identically for ε ≥ ε0 , despite the
+complete absence of any spectral gap. By contrast, over any fixed absolute window [t1 , t2 ] with
+t1 ≥ tarr (ε), κint ≡ γ0 is strictly constant.
+
+Proof. Because t0 (ε) = αε/v < ε/v = tarr (ε), the interval [t0 , t0 + τ ] ∩ [tarr , ∞) has length
+τeff (ε) = max(0, t0 +τ −tarr ) = max(0, τ −(1−α)ε/v), strictly decreasing in ε (Lean 4 Theorem 32).
+Integrating the piecewise-constant rate γ0 1t≥tarr over [t0 , t0 +τ ] and dividing by τ yields (28), strictly
+decreasing for ε1 < ε2 ≤ ε0 (Lean 4 Theorem 33). At v1 parameters (α = 45 , v = 2, τ = 2, γ0 = 45 ),
+ε
+) drops linearly to zero at ε0 = 20 (Suite 6).
+κint (ε) = 54 (1 − 20
+Figure 2(b) confirms this diagnosis on exact full-density-matrix Lindblad RK4 integration of
+the N = 7 TFIM (J = 1, γ = 0.8, τ = 2, dt = 0.05, initial state | ↑ · · · ↑⟩z with maximal Cx ,
+subtracting the exact γ = 0 unitary baseline): over ε = 1, . . . , 5, the co-moving dissipative excess
+∆κint = κγint − κ0int decays with apparent log-slope 0.164/site in the gapped phase (h = 1.5), but
+with a steeper slope 0.237/site at the gapless critical point (h = 1.0), while the fixed window [3, 5]
+shows no exponential decay at all (rising from 0.170 to 3.265 as the causal front and finite-chain
+boundary reflection traverse the window). Moreover, site 0 of a homogeneous TFIM is spectrally
+in-band with its own magnon continuum, so no gap protection exists without a detuned sub-gap
+probe. Reliable numerical diagnostics must therefore extract asymptotic Liouvillian rapidities
+(or fixed-window long-time tails), always subtract γ = 0, and always pass a gapless critical-point
+control.
+
+7
+
+Operational Resource Horizon, Heating-Sink Counterexample,
+and Revised Interacting Conjecture
+
+7.1
+
+Logarithmic isolation cost and thermal/bypass saturation floors
+
+Combining the exact evanescent rate law (21) with realistic physical floors—thermal bulk activation
+κth ∼ e−∆/(kB T ) and direct bypass coupling κbypass ∼ gb2 —yields the total effective decay rate
+κtot (ε) = P∞ e−2q(ωb )ε + κfloor ,
+13
+
+κfloor := κth + κbypass > 0.
+
+(29)
+
+Proposition 7.1 (Thermodynamic power window, logarithmic width law, and floor saturation;
+Interface, Lean 4 Theorems 27, 34, 35 ). Let ρ be a purity-capped full-rank state (λmin (ρ) ≥ η > 0)
+with coherence C(ρ) > 0, maintained at temperature T with total rate law (29):
+1. Thermodynamic coherence-loss power window (pure dephasing vs. dual-rail loss):
+(a) Pointer-preserving pure dephasing (∆[Lϕ (ρ)] = 0, HS = E0 IS , total dephasing rate
+Γϕ,tot (ε) > 0): by Theorems 2.2 and 2.3, every zero-entropy-battery thermal protocol
+satisfies Pextra ≥ Pdiss (ρ) := kB T Ċloss (ρ), where the dissipative free-energy drain obeys the
+exact two-sided window (Lean 4 Theorem 27)
+2kB T Γϕ,tot (ε) C(ρ) ≤ Pdiss (ρ) ≤ kB T Γϕ,tot (ε) g(1 − 2η) C(ρ).
+Consequently, any agent with budget Pmax < 2kB T Γϕ,tot (ε) C(ρ) is provably unable to
+sustain ρ (effective classicality), whereas the upper bound caps the instantaneous free-energy
+drain Pdiss (ρ) (achieving Pextra ≈ Pdiss requires idealized reversible feedback; Theorem 2.2
+itself proves only the lower bound).
+(b) Number-conserving dual-rail amplitude damping (Leff = κtot (ε)D|2L ⟩⟨1L | , Proposition 2.4(3)): because ∆[Leff (ρL )] ̸= 0, Theorem 2.2 does not apply directly without
+a population-restoring baseline, and no state-uniform MLSI lower bound Ċloss ≥ κtot C
+holds (in the small-coherence limit c → 0, Ċloss /C → κtot (1/ ln(p1 /p0 ) − p0 /(p1 − p0 )) → 0
+as p0 /p1 → 0+ ). Instead, Proposition 2.4(3) gives exact linear scaling Ċloss (ρL ) =
+κtot (ε) I(ρL ) ≤ 2κtot (ε) ln(η −1 ) with I(ρL ) > 0 independent of ε.
 −1
-2. Logarithmic buffer width: Above the floor (κfloor ≪ Ttarget
-), achieving unassisted coher1
+), achieving unassisted coher2. Logarithmic buffer width: Above the floor (κfloor ≪ Ttarget
+1
 ∗
 −1
 ence lifetime Ttarget ∼ κ(ε) requires buffer width ε (Ttarget ) = 2q(ω
@@ -1280,12 +1330,12 @@ Whenever e−2q(ωb ) ≤ 12 (e.g. µ = 3, ω = 0 where e−2q(0) = 49 < 21 , or
 (µ/2)2 = 14 ), each additional buffer site at least doubles sustainable coherence lifetime (Lean 4
 Theorem 35).
 
+3. Saturation radius: Whenever P∞ > κfloor , beyond the positive crossover width εsat :=
 1
-3. Saturation radius: Beyond the crossover width εsat := 2q(ω
-ln(P∞ /κfloor ) where P∞ e−2qε ≤
-b)
-κfloor , we have κfloor < κtot (ε) ≤ 2κfloor (Lean 4 Theorem 34): thickening the buffer further
-improves maintenance power by at most a factor of 2.
+−2qε ≤ κ
+floor , we have κfloor < κtot (ε) ≤ 2κfloor (Lean 4
+2q(ωb ) ln(P∞ /κfloor ) > 0 where P∞ e
+Theorem 34): thickening the buffer further reduces total decoherence by at most a factor of 2.
 
 7.2
 
@@ -1294,33 +1344,42 @@ Heating-sink counterexample and revised interacting-buffer conjecture
 Version 1’s Conjecture 1 omitted any thermodynamic passivity constraint on the far-boundary
 Markovian environment. That omission admits a direct counterexample:
 Remark 7.2 (Non-passive heating-sink counterexample). Consider a gapped spin or fermionic
-buffer initialized in its ground state (T = 0, gap ∆ > 0) coupled weakly to a zero-frequency
-system observable via a local density interaction Hint = g σSz n1 (where n1 counts buffer excitations
-at site 1), and attach an active (heating or depolarizing) Markovian dissipator at site ε—for
+buffer initialized in its ground state (T = 0, gap ∆ > 0) coupled weakly to a zero-frequency system
+observable via a local density interaction Hint = g σSz n1 (where n1 counts buffer excitations at
+site 1), and attach an active (heating or depolarizing) Markovian dissipator at site ε—for instance
 √
 √
-instance L+ = γ+ c†ε or Lx = γ+ σεx with γ+ > 0. Because L+ injects real bulk quasiparticles
-of energy E(k) ≥ ∆ at site ε at rate Θ(γ+ ), those quasiparticles propagate ballistically at group
-velocity vg = maxk |E ′ (k)| > 0 across the buffer to site 1, producing an ε-independent excitation
-flux ⟨n1 ⟩ = Θ(γ+ ) and hence ε-independent dephasing of σSx even at T = 0. Exponential rate
-inheritance therefore requires the far-boundary sink to be passive (or KMS-thermal at temperature
-T ≪ ∆/kB ).
+L+ = γ+ c†ε or Lx = γ+ σεx with γ+ > 0. Because L+ injects real bulk quasiparticles of energy
+E(k) ≥ ∆ at site ε at flux rate Θ(γ+ ), those quasiparticles propagate ballistically at group velocity
+vg = maxk |E ′ (k)| > 0 across the buffer to site 1, producing an ε-independent excitation density
+⟨n1 ⟩ (Θ(γ+ ) in the presence of finite drain, or O(1) without drain) and hence ε-independent
+dephasing of σSx even at T = 0. Exponential rate inheritance therefore requires the far-boundary
+sink to be passive (or KMS-thermal at temperature T ≪ ∆/kB ).
 Incorporating both passivity and weak system-buffer coupling, the open interacting problem
 takes the following corrected form:
-13
-
-Conjecture 7.3 (Rate inheritance for interacting gapped buffers; Conjecture). Let the buffer be
+Conjecture 7.3 (Rate inheritance for interacting gapped buffers; Conjecture). Let the buffer be
 a finite-range interacting 1D spin or fermionic chain of width ε with a unique gapped ground state
 (uniform spectral gap ∆ > 0 independent of ε), initialized near its Gibbs state at temperature
-kB T ≪ ∆. Couple a finite-dimensional system S, whose relevant operator system V<∆−δ has Bohr
-frequencies strictly inside (−∆ + δ, ∆ − δ) (δ > 0), to site 1 with weak coupling 0 < g ≪ δ, and
-attach to site ε a passive KMS-thermal Markovian bath (satisfying quantum detailed balance
-with respect to the buffer’s temperature-T Gibbs state, so that excitation injection is Boltzmannsuppressed by e−∆/(kB T ) ). Then in the weak-coupling Davies regime [22], the effective dissipative
-generator LS induced on V<∆−δ satisfies
-∗
+14
 
-∥LS ∥cb ≤ poly(ε) e−ε/ξ + O e−∆/(kB T ) ,
-
+kB T ≪ ∆. Couple a finite-dimensional system S, whose relevant operator system V<∆−δ has Bohr
+frequencies strictly inside (−∆ + δ, ∆ − δ) (δ > 0), to site 1 with weak coupling 0 < g ≪ δ, and
+attach near site ε a quasi-local passive KMS-thermal Markovian bath (satisfying quantum detailed
+balance with respect to the buffer’s temperature-T Gibbs state, with exponentially localized jump
+support near site ε, so that bulk excitation injection is Boltzmann-suppressed by e−∆/(kB T ) ). Then
+in the weak-coupling Davies regime [22], the dissipative part Ldiss
+of the induced generator on
+S
+2
+V<∆−δ (excluding the unitary O(g /∆) Lamb-shift Hamiltonian HLS ) satisfies
+∥Ldiss
+S ∥cb ≤
+
+i
+g2 h
+∗
+poly(ε) e−ε/ξ + O e−∆/(kB T ) ,
+∆
 
 (30)
 
@@ -1362,22 +1421,26 @@ certificates, floating-point eigenvalue cross-checks, and prose analytic limits,
 exact verification boundary of every result in this manuscript.
 Reproducibility protocol. All code, formal proofs, exact certificates, numerical campaign
 outputs, and figure scripts are archived under MIT/CC0/CC-BY-4.0 licenses at https://gi
-thub.com/lluiseriksson/heisenberg-cut-resource-boundary-v2 (release v1.0.0, with
+thub.com/lluiseriksson/heisenberg-cut-resource-boundary-v2 (release v1.0.1, with
 continuous integration verifying all Lean 4.36.0 and Python gates on main and release tags):
 1. Lean 4.36.0 build and axiom audit:
-cdlean&&lean-DwarningAsError=true-oHeisenbergCutResourceBoundary.oleanHeisenbergCutResourceBo
-undary.lean
-LEAN_PATH=.lean-DwarningAsError=trueAuditAxioms.lean
+cd lean && lean -DwarningAsError=true -o HeisenbergCutResourceBoundary.olean \
+HeisenbergCutResourceBoundary.lean
+LEAN_PATH=. lean -DwarningAsError=true AuditAxioms.lean
 
-14
+15
 
-Table 2: Exact formalization boundary for ARR-2025-1Q29S482V08T1VV0 (v2). All 35 declarations
+Table 2: Exact formalization boundary for ARR-2025-1Q29S482V08T1VV0 (v2). All 36 declarations
 in lean/HeisenbergCutResourceBoundary.lean compile under standalone zero-Mathlib Lean 4.36.0
 (-DwarningAsError=true, 0 sorry, 0 native_decide, audited in lean/AuditAxioms.lean with axioms
 strictly in [propext,Classical.choice,Quot.sound]).
 Manuscript Result
 
-Lean 4.36.0 Audited Declarations (35 total)
+Lean 4.36.0 Audited Declarations (36 total)
+
+Exact SymPy
+
+Prose / Analytic Limit
 
 Thm 3.1 (Chebyshev
 recurrence & Binet
@@ -1388,12 +1451,9 @@ minor_odd_recurrence,
 chebyshev_characteristic_root_vieta,
 chebyshev_closed_form_solution,
 kitaev_charpoly_binet_form (5)
-Thm 3.1 & 3.2
 rank_one_factorization_det_zero,
-(Rank-1 factorization, c_plus_exact_factorization,
-sub-gap χ > 1, Zeno
+c_plus_exact_factorization,
 c_minus_exact_factorization, charpoly_e
-1/γ)
 xact_left_right_factorization,
 secular_ratio_identity,
 subgap_dispersion_strictly_gt_one,
@@ -1401,33 +1461,8 @@ band_edge_closure_identity,
 boundary_im_part_exact_identity,
 zeno_numerator_exact_identity,
 zeno_numerator_strictly_pos,
-zeno_strong_loss_upper_bound (11)
-Thm 4.1 (Topological trivial_vs_topological_zero_roots,
-zero mode &
-topological_f_plus_vanishes_at_zero,
-inverted-U γ-law)
-topological_c_plus_linear_coeff_exact,
-topological_c_minus_const_exact,
-topological_zm_amgm_minimum,
-topological_zm_ratio_strictly_lt_one (6)
-Thm 2.2, 2.3 &
-qubit_coherence_loss_quadratic_ratio,
-Prop 2.4 (Sandwich,
-qubit_g_series_term_monotone,
-parity, power window) qubit_purity_divergent_lower_bound,
-dual_rail_parity_sector_invariant,
-maintenance_power_feasibility_window (5)
-Thm 5.1 (Bohr
-bohr_operator_system_self_adjoint_unit
-operator system vs.
-al, bohr_subalgebra_counterexample_non_c
-subalgebra)
-losed, bohr_subalgebra_iff_transitive,
-bohr_clustered_spectrum_is_subalgebra
-
-Exact SymPy
-
-Prose / Analytic Limit
+zeno_strong_loss_upper_bound,
+dark_mode_factorization_at_omega0_eq_mu
 
 Suite 1 (ε = 1..6
 exact det)
@@ -1436,7 +1471,8 @@ Laplace expansion of (3, 4)
 cut for arbitrary ε ≥ 2
 
 Suite 2 (Gröbner
-mod Vieta,
+mod Vieta, dark
+mode det = 0,
 rational cosh q)
 
 Implicit function theorem
@@ -1482,6 +1518,37 @@ Fig. 2(b) exact N = 7
 TFIM density-matrix RK4
 sweeps
 
+Thm 3.1, 3.2 &
+Cor 3.3 (Rank-1
+factorization, dark
+mode, χ > 1, Zeno
+1/γ)
+
+(12)
+Thm 4.1 (Topological
+zero mode &
+inverted-U γ-law)
+
+trivial_vs_topological_zero_roots,
+topological_f_plus_vanishes_at_zero,
+topological_c_plus_linear_coeff_exact,
+topological_c_minus_const_exact,
+topological_zm_amgm_minimum,
+topological_zm_ratio_strictly_lt_one (6)
+Thm 2.2, 2.3 &
+qubit_coherence_loss_quadratic_ratio,
+Prop 2.4 (Sandwich,
+qubit_g_series_term_monotone,
+parity, power window) qubit_purity_divergent_lower_bound,
+dual_rail_parity_sector_invariant,
+maintenance_power_feasibility_window (5)
+Thm 5.1 (Bohr
+bohr_operator_system_self_adjoint_unit
+operator system vs.
+al, bohr_subalgebra_counterexample_non_c
+subalgebra)
+losed, bohr_subalgebra_iff_transitive,
+bohr_clustered_spectrum_is_subalgebra
 (4)
 Prop 6.1 & 7.1
 (Window artifact,
@@ -1495,25 +1562,27 @@ thermal_bypass_floor_dominance,
 geometric_lifetime_doubling_law (4)
 
 2. AST zero-float audit and exact verification:
+python src/ast_zero_float_audit.py && python src/exact_verify.py && pytest -W error
+-v
 
-pythonsrc/ast_zero_float_audit.py&&pythonsrc/exact_verify.py&&pytest-Werror-v (8/8 tests
-passing; 0 float literals, 0 float() calls, 0 floating-point imports in src/exact_verify.py and
-tests/test_heisenberg_cut.py).
-
+(8/8 tests passing; 0 float literals, 0 float() calls, 0 floating-point imports in src/exact_verify.py
+and tests/test_heisenberg_cut.py).
 3. Separated deterministic numerical campaign and figures:
-pythonsrc/numerical_campaign_and_figures.py reproduces data/numerical_campaign.json (Table 1,
-Fock-space deviation 6.66 × 10−16 , N = 7 TFIM controls) and Figures 1–2.
+python src/numerical_campaign_and_figures.py
+
+reproduces data/numerical_campaign.json (Table 1, Fock-space deviation 6.66 × 10−16 , N = 7
+TFIM controls) and Figures 1–2.
 
 AI Assistance Disclosure
 Authored by Lluis Eriksson with AI-assisted mathematical formulation, standalone Lean 4.36.0
 formalization, AST-audited zero-float SymPy verification, numerical plotting, and manuscript
 preparation (Google Antigravity). All algebraic theorems are independently kernel-checked by
-Lean 4.36.0 and exact rational SymPy suites; the author takes full responsibility for all scientific
+16
+
+Lean 4.36.0 and exact rational SymPy suites; the author takes full responsibility for all scientific
 claims.
 
-15
-
-References
+References
 [1] J. S. Bell. Against ‘measurement’. Physics World, 3(8):33–40, 1990.
 [2] E. Joos and H. D. Zeh. The emergence of classical properties through interaction with the
 environment. Zeitschrift für Physik B, 59:223–243, 1985.
@@ -1546,11 +1615,11 @@ Modern Physics, 89:041003, 2017.
 of quantum states. Nature Communications, 5:3821, 2014.
 [17] M. J. Kastoryano and K. Temme. Quantum logarithmic sobolev inequalities and rapid mixing.
 Journal of Mathematical Physics, 54:052202, 2013.
-[18] Á. Capel, C. Rouzé, and D. Stilck França. The modified logarithmic sobolev inequality for quantum spin systems: classical and commuting nearest neighbour interactions. arXiv:2009.11817,
-2020.
-16
+17
 
-[19] T. Prosen. Third quantization: a general method to solve master equations for quadratic
+[18] Á. Capel, C. Rouzé, and D. Stilck França. The modified logarithmic sobolev inequality for quantum spin systems: classical and commuting nearest neighbour interactions. arXiv:2009.11817,
+2020.
+[19] T. Prosen. Third quantization: a general method to solve master equations for quadratic
 open fermi systems. New Journal of Physics, 10:043026, 2008.
 [20] T. Barthel and Y. Zhang. Solving quasi-free and quadratic lindblad master equations for open
 fermionic and bosonic systems. Journal of Statistical Mechanics: Theory and Experiment,
@@ -1586,6 +1655,6 @@ Physical Review Letters, 91:120403, 2003.
 [35] L. Masanes, T. D. Galley, and M. P. Müller. The measurement postulates of quantum
 mechanics are operationally redundant. Nature Communications, 10:1361, 2019.
 
-17
+18
 
 
